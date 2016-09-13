@@ -1,0 +1,21 @@
+2015 Spring
+* Conference on Learning and Memory (UT Austin, TX, Apr 24)
+* Affiliate's Day (Rice Univ, Apr 29)
+
+2015 Fall
+* Discover Research Fair (Rice Univ, Aug 27)
+* NeuroRegeneration Collaborative Symposium (Rice Univ, Sep 2)
+* Gulf Coast Cluster for NeuroEngineering 5th Annual Symposium (Rice Univ, Oct 2)
+* Neuroscience 2015 (Chicago, IL, Oct 17)
+* 22nd Annual Neuroscience Poster Session (UTHealth, Dec 6)
+
+2016 Spring
+* Affiliate's Day (Rice Univ, Apr 6)
+* NeuroX (Rice Univ, May 25)
+* University College London (London UK, Jun 17)
+
+2016 Fall
+* EMBC 2016 (Orlando, FL, Aug 18)
+* Rome? I suppose I will present something, but not sure if this counts...
+* Neuroscience 2016 (San Diego, CA, Nov 15)
+
