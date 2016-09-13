@@ -11,7 +11,7 @@
     * cost: free
     * url: <http://med.uth.edu/nrc>
 
-1. ** 8th International IEEE EMBS Neural Engineering Conference (NER'17) **
+1. **8th International IEEE EMBS Neural Engineering Conference (NER'17)**
     * when: May 25--28, 2017
     * where: Shanghai, China
     * full paper submission: 1 September -- 1 December, 2106
