@@ -11,6 +11,14 @@
     * cost: free
     * url: <http://med.uth.edu/nrc>
 
+1. ** 8th International IEEE EMBS Neural Engineering Conference (NER'17) **
+    * when: May 25--28, 2017
+    * where: Shanghai, China
+    * full paper submission: 1 September -- 1 December, 2106
+    * registration deadline: ???
+    * cost: ???
+    * url: <http://neuro.embs.org/2017/>
+
 1. **International Conference on Mathematical Neuroscience (ICMNS) 2017**
     * when: May 30--June 2, 2017
     * where: Boulder, CO
@@ -18,7 +26,14 @@
     * registration deadline: ???
     * cost: ???
     * url: <http://www.colorado.edu/amath/international-conference-mathematical-neuroscience-2017>
-    * posters:
+
+1. **39th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC'17)**
+    * when: July 11--15, 2017
+    * where: Jeju island, Korea
+    * 4-page submission: September 2106 -- 3 February 2017
+    * registration deadline: ???
+    * cost: ???
+    * url: <http://embc.embs.org/2017/>
 
 ## Past events
 
