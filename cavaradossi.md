@@ -25,20 +25,23 @@ Procedure to swap:
 1. enable card for recording
 
 **swap times and schedule**
-* 00:00
-* 01:30
-* 03:00
-* 04:30
-* 06:00 - move upstairs
-* 07:30 - experiment starts
-* 09:00 
-* 10:30 - experiment ends
-* 12:00 - in home cage
-* 13:30
-* 15:00
-* 16:30
-* 18:00
-* 19:30
-* 21:00
-* 22:30
-* 24:00
+* 00:00 - 
+* 01:30 - sd01
+* 03:00 - sd02
+* 04:30 - sd03
+* 06:00 - sd04 --- move upstairs
+* 07:30 - sd05 --- experiment starts
+* 09:00 - sd06 
+* 10:30 - sd07 --- experiment ends
+* 12:00 - sd08 --- in home cage
+* 13:30 - sd09
+* 15:00 - sd10
+* 16:30 - sd11
+* 18:00 - sd12
+* 19:30 - sd13
+* 21:00 - sd14
+* 22:30 - sd15
+* 24:00 - sd16
+
+**data storage requirements**
+270 bytes per packet at 30,000 packets per second ==> approx 27 GB per hour ==> 650 GB per day
