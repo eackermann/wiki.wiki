@@ -9,6 +9,6 @@
 
 **experimental plan:** 
 
-* sleep --> w-maze --> sleep --> linear track --> sleep |batt| --> w-maze --> sleep
-* (15 min) --> (15 min) --> (15 min) --> (15 min) --> (15 min) |batt| --> (15 min) --> (60 min)
-* (20 min) --> (20 min) --> (20 min) --> (20 min) --> (20 min) |batt| --> (20 min) --> (60 min)
+* |battery| --> sleep --> w-maze --> sleep --> linear track --> sleep --> |battery| --> w-maze --> sleep --> |battery|
+* |battery| --> (15 min) --> (15 min) --> (15 min) --> (15 min) --> (15 min) --> |battery| --> (15 min) --> (60 min) --> |battery|
+* |battery| --> (20 min) --> (20 min) --> (20 min) --> (20 min) --> (20 min) --> |battery| --> (20 min) --> (60 min) --> |battery|
