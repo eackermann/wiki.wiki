@@ -35,12 +35,12 @@ Procedure to swap:
 * **10:30 - sd07 / sd08 --- experiment ends**
 * 12:00 - sd08 / sd09 --- feed, weigh, fill out log, rat back in home cage
 * 13:30 - sd09 / sd10 --- Etienne back in home cage
-* 15:00 - sd10 / sd11
-* 16:30 - sd11 / sd12
-* 18:00 - sd12 / sd13 --- Etienne might need to get ready for Brochstein (otherwise, sleep some more)
+* 15:00 - sd10 / sd11 --- Zzzz Zzzz
+* 16:30 - sd11 / sd12 --- Zzzz Zzzz
+* 18:00 - sd12 / sd13 --- Etienne gets ready for Brochstein
 * 19:30 - sd13 / sd14 --- process data in Brochstein, up until sd08
 * 21:00 - sd14 / sd15
-* 22:30 - sd15 / sd16 
+* 22:30 - sd15 / sd16 --- Zzzz Zzzz (in office)
 * 24:00 - sd16 
 
 **data storage requirements**
