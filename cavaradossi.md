@@ -14,7 +14,18 @@
 * |battery| --> (20 min) --> (20 min) --> (20 min) --> (20 min) --> (20 min) --> |battery| --> (20 min) --> (60 min) --> |battery|
 In addition, I will endeavor to swap SD cards every 90 minutes, and expect to lose 10 minutes per swap.
 
-Procedure to swap:
+**procedure to swap**
+1. check if LED seems off (presumably recording)
+1. disconnect on Trodes to stop streaming (note if solid amber LED comes on)
+1. carefully remove cap; unplug battery
+1. eject SD card
+1. insert new SD card
+1. attach new cap, and make sure that solid amber LED is on (swap out card with backup if needed)
+1. start streaming from source in Trodes, and note if amber LED goes out
+1. plug used battery cap into charger (blinking charger means fully charged)
+1. extract SD card as per instructions below
+
+FORM MUST Include: person, SD card, battery lid, amber on when removed? amber on when inserted? check for rec start? Notes
 
 **procedure to store data**
 1. run pcheck.exe on card, and copy output into .pcheck file
