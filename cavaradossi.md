@@ -24,7 +24,7 @@ Procedure to swap:
 1. writeConfig 128
 1. enable card for recording
 
-**swap times and schedule**
+**swap times and daily schedule**
 * 00:00 - sd16 / sd01 --- Etienne's shift starts
 * 01:30 - sd01 / sd02 
 * 03:00 - sd02 / sd03
