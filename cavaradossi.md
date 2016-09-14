@@ -6,3 +6,7 @@
 **coordinates:** -3.6 mm AP and 2.4 mm ML, on the right side.
 
 **surgery:** August 29, 2016
+
+**experimental plan:** 
+
+sleep --> w-maze --> sleep --> linear track --> sleep --> w-maze --> sleep
