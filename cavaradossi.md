@@ -37,25 +37,6 @@ FORM MUST Include: person, SD card, battery lid, amber on when removed? amber on
 1. writeConfig 128
 1. enable card for recording
 
-**swap times and daily schedule**
-* 00:00 - sd16 / sd01 --- Etienne's shift starts
-* 01:30 - sd01 / sd02 
-* 03:00 - sd02 / sd03
-* 04:30 - sd03 / sd04
-* 06:00 - sd04 / sd05 --- move rat upstairs
-* **07:30 - sd05 / sd06 --- experiment starts**
-* **09:00 - sd06 / sd07**
-* **10:30 - sd07 / sd08 --- experiment ends**
-* 12:00 - sd08 / sd09 --- feed, weigh, fill out log, rat back in home cage
-* 13:30 - sd09 / sd10 --- Etienne back in home cage [Zzzz Zzzz]
-* 15:00 - sd10 / sd11 --- Zzzz Zzzz
-* 16:30 - sd11 / sd12 --- Zzzz Zzzz
-* 18:00 - sd12 / sd13 --- Etienne gets ready for Brochstein
-* 19:30 - sd13 / sd14 --- process data in Brochstein, up until sd08
-* 21:00 - sd14 / sd15
-* 22:30 - sd15 / sd16 --- Zzzz Zzzz (in office)
-* 24:00 - sd16 
-
 **swap times and NEW daily schedule**
 
 [E] <==> Etienne takes this shift; [***] <==> someone else takes this shift
