@@ -33,7 +33,7 @@ Procedure to swap:
 * 07:30 - sd05 --- experiment starts
 * 09:00 - sd06 
 * 10:30 - sd07 --- experiment ends
-* 12:00 - sd08 --- in home cage
+* 12:00 - sd08 --- feed, weigh, fill out log, back in home cage
 * 13:30 - sd09
 * 15:00 - sd10
 * 16:30 - sd11
