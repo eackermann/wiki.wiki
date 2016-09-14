@@ -9,4 +9,5 @@
 
 **experimental plan:** 
 
-sleep --> w-maze --> sleep --> linear track --> sleep --> w-maze --> sleep
+sleep --> w-maze --> sleep --> linear track --> sleep || --> w-maze --> sleep
+(15 min) --> (15 min) --> (15 min) --> (15 min) --> (15 min) || --> (15 min) --> (60 min)
