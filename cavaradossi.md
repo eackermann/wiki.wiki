@@ -9,5 +9,6 @@
 
 **experimental plan:** 
 
-sleep --> w-maze --> sleep --> linear track --> sleep || --> w-maze --> sleep
-(15 min) --> (15 min) --> (15 min) --> (15 min) --> (15 min) || --> (15 min) --> (60 min)
+* sleep --> w-maze --> sleep --> linear track --> sleep |batt| --> w-maze --> sleep
+* (15 min) --> (15 min) --> (15 min) --> (15 min) --> (15 min) |batt| --> (15 min) --> (60 min)
+* (20 min) --> (20 min) --> (20 min) --> (20 min) --> (20 min) |batt| --> (20 min) --> (60 min)
