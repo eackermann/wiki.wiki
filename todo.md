@@ -3,6 +3,8 @@
 1. Thursday morning, pick up Italian visa
 1. make presentation for Italy
 1. write rent check for Italy
+1. let Austin know of schedule
+1. lab meeting slide
 1. respond to Pamela
 1. respond to Conrad
 1. respond to John
