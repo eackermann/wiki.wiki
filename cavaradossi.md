@@ -58,7 +58,7 @@ FORM MUST Include: person, SD card, battery lid, amber on when removed? amber on
 
 **swap times and NEW daily schedule**
 
-[E] --> Etienne takes this shift; [***] someone else takes this shift
+[E] <==> Etienne takes this shift; [***] <==> someone else takes this shift
 
 * 00:00 - sd16 / sd01 --- [E]
 * 01:30 - sd01 / sd02 --- [E] 
