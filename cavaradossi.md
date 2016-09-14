@@ -57,7 +57,9 @@ FORM MUST Include: person, SD card, battery lid, amber on when removed? amber on
 * 24:00 - sd16 
 
 **swap times and NEW daily schedule**
+
 [E] --> Etienne takes this shift; [***] someone else takes this shift
+
 * 00:00 - sd16 / sd01 --- [E]
 * 01:30 - sd01 / sd02 --- [E] 
 * 03:00 - sd02 / sd03 --- [E]
@@ -65,13 +67,13 @@ FORM MUST Include: person, SD card, battery lid, amber on when removed? amber on
 * 06:00 - sd04 / sd05 --- [E]
 * 07:30 - sd05 / sd06 --- [E]
 * 09:00 - sd06 / sd07 --- [***] Etienne back in home cage [Zzzz Zzzz]
-* 10:30 - sd07 / sd08 --- [***]
-* 12:00 - sd08 / sd09 --- [***]
+* 10:30 - sd07 / sd08 --- [***] [Zzzz Zzzz]
+* 12:00 - sd08 / sd09 --- [***] [Zzzz Zzzz]
 * 13:30 - sd09 / sd10 --- [***] move rat upstairs
 * 15:00 - sd10 / sd11 --- [E] experiment starts [setup from about 2 pm daily]
 * 16:30 - sd11 / sd12 --- [E]
 * 18:00 - sd12 / sd13 --- [E] experiment ends
-* 19:30 - sd13 / sd14 --- [E***] feed, weigh, fill out log, rat back in home cage [need help for at least 4 days]
+* 19:30 - sd13 / sd14 --- [E***] feed, weigh, fill out log, rat back in home cage
 * 21:00 - sd14 / sd15 --- [E***]
 * 22:30 - sd15 / sd16 --- [E]
 * 24:00 - sd16 
