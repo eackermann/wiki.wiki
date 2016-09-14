@@ -44,4 +44,4 @@ Procedure to swap:
 * 24:00 - sd16 
 
 **data storage requirements**
-270 bytes per packet at 30,000 packets per second ==> approx 27 GB per hour ==> 650 GB per day
+270 bytes per packet at 30,000 packets per second ==> approx 27 GB per hour ==> 650 GB per day. Ideally I would record continuously for one week ==> 4.5 TB of data
