@@ -57,3 +57,10 @@ Procedure to swap:
 * Wed 21
 * Thu 22
 * Fri 23 --- take Cavaradossi off of food deprivation
+
+## Big questions
+
+1. when shall we lower tetrodes / look at tethered data?
+1. where shall I store all the data, or is cloud-based sufficient for now?
+1. when shall I start w-maze?
+1. 
