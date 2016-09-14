@@ -15,6 +15,7 @@
 In addition, I will endeavor to swap SD cards every 90 minutes, and expect to lose 10 minutes per swap.
 
 **procedure to swap**
+
 1. check if LED seems off (presumably recording)
 1. disconnect on Trodes to stop streaming (note if solid amber LED comes on)
 1. carefully remove cap; unplug battery
@@ -28,6 +29,7 @@ In addition, I will endeavor to swap SD cards every 90 minutes, and expect to lo
 FORM MUST Include: person, SD card, battery lid, amber on when removed? amber on when inserted? check for rec start? Notes
 
 **procedure to store data**
+
 1. run pcheck.exe on card, and copy output into .pcheck file
 1. extract SD card on Windows machine
 1. record extraction on Google form
