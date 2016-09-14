@@ -25,23 +25,23 @@ Procedure to swap:
 1. enable card for recording
 
 **swap times and schedule**
-* 00:00 -      ---- Etienne's shift starts
-* 01:30 - sd01 
-* 03:00 - sd02
-* 04:30 - sd03
-* 06:00 - sd04 --- move rat upstairs
-* 07:30 - sd05 --- experiment starts
-* 09:00 - sd06 
-* 10:30 - sd07 --- experiment ends
-* 12:00 - sd08 --- feed, weigh, fill out log, rat back in home cage
-* 13:30 - sd09 --- Etienne back in home cage
-* 15:00 - sd10
-* 16:30 - sd11
-* 18:00 - sd12 --- Etienne might need to get ready for Brochstein (otherwise, sleep some more)
-* 19:30 - sd13 --- process data in Brochstein, up until sd08
-* 21:00 - sd14
-* 22:30 - sd15 
-* 24:00 - sd16
+* 00:00 - sd16 / sd01 --- Etienne's shift starts
+* 01:30 - sd01 / sd02 
+* 03:00 - sd02 / sd03
+* 04:30 - sd03 / sd04
+* 06:00 - sd04 / sd05 --- move rat upstairs
+* **07:30 - sd05 / sd06 --- experiment starts**
+* 09:00 - sd06 / sd07 
+* 10:30 - sd07 / sd08 --- experiment ends
+* 12:00 - sd08 / sd09 --- feed, weigh, fill out log, rat back in home cage
+* 13:30 - sd09 / sd10 --- Etienne back in home cage
+* 15:00 - sd10 / sd11
+* 16:30 - sd11 / sd12
+* 18:00 - sd12 / sd13 --- Etienne might need to get ready for Brochstein (otherwise, sleep some more)
+* 19:30 - sd13 / sd14 --- process data in Brochstein, up until sd08
+* 21:00 - sd14 / sd15
+* 22:30 - sd15 / sd16 
+* 24:00 - sd16 
 
 **data storage requirements**
 270 bytes per packet at 30,000 packets per second ==> approx 27 GB per hour ==> 650 GB per day
