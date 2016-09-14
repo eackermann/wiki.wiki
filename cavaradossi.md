@@ -45,3 +45,15 @@ Procedure to swap:
 
 **data storage requirements**
 270 bytes per packet at 30,000 packets per second ==> approx 27 GB per hour ==> 650 GB per day. Ideally I would record continuously for one week ==> 4.5 TB of data
+
+**long-term schedule**
+* Wed 14 --- put Cav on food deprivation, and run on linear track
+* Thu 15 --- linear track and w-maze habituation? [check with Caleb]
+* Fri 16 --- full first day of experiment, but don't expect place cells on w-maze?
+* Sat 17 ---
+* Sun 18
+* Mon 19
+* Tue 20
+* Wed 21
+* Thu 22
+* Fri 23 --- take Cavaradossi off of food deprivation
