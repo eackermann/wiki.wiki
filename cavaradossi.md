@@ -31,8 +31,8 @@ Procedure to swap:
 * 04:30 - sd03 / sd04
 * 06:00 - sd04 / sd05 --- move rat upstairs
 * **07:30 - sd05 / sd06 --- experiment starts**
-* 09:00 - sd06 / sd07 
-* 10:30 - sd07 / sd08 --- experiment ends
+* **09:00 - sd06 / sd07**
+* **10:30 - sd07 / sd08 --- experiment ends**
 * 12:00 - sd08 / sd09 --- feed, weigh, fill out log, rat back in home cage
 * 13:30 - sd09 / sd10 --- Etienne back in home cage
 * 15:00 - sd10 / sd11
