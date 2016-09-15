@@ -18,6 +18,7 @@ For reference, the linear track runs this:
      by Caleb Kemere and Nicola Park, 2013
      modified by Etienne Ackermann, 01/21/2014 to fix bugs, and to add web server (subsequently removed)
      modified by Etienne Ackermann, 08/12/2016 to add LED sync
+     modified by Etienne Ackermann, 09/15/2016 to change from digitalread to analogread for interfacing with SpikeGadgets ECU 
      */
 
     // Arduino input pins corresponding to food well beam breaks
