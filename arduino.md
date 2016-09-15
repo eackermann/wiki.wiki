@@ -4,8 +4,7 @@
 
 For backup, the linear track runs this:
 
-/*
-      Behavior Control with blinking LED for video synchronization
+     /* Behavior Control with blinking LED for video synchronization
      
      General template:
      Collects input from digital inputs (e.g., beam breaks over food wells),
