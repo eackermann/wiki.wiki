@@ -2,7 +2,7 @@
 
     chmod a+rw /dev/ttyACM0
 
-For backup, the linear track runs this:
+For reference, the linear track runs this:
 
      /* Behavior Control with blinking LED for video synchronization
      
