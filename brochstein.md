@@ -11,3 +11,4 @@
 - 20:06 one came to study 
 - 20:07 one came to study
 - 20:20 grad student joined
+- 20:26 grad student left
