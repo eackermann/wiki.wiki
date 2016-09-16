@@ -17,5 +17,7 @@
 2016 Fall
 * EMBC 2016 (Orlando, FL, Aug 18)
 * Rome? I suppose I will present something, but not sure if this counts...
+* 6th Annual NeuroEngineering Symosium (Rice Univ, Oct 6)
 * Neuroscience 2016 (San Diego, CA, Nov 15)
+* 23rd Annual Neuroscience Poster Session (UTHealth, Dec 3)
 
