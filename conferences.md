@@ -5,6 +5,13 @@
 
 ***
 
+1. **6th Annual NeuroEngineering Symposium**
+    * when: Thursday, October 6, 2016
+    * where: BRC
+    * poster abstract submission: Monday September 26th, to dmk2 at rice.edu (Dawn Koob)
+    * cost: free
+    * url: <http://6thannualneuroengineeringsymposium.blogs.rice.edu/abstract-and-poster-submission-information/>
+
 1. **23rd Annual Neuroscience Poster Session**
     * when: Saturday, December 3, 2016
     * where: UTHealth
