@@ -9,3 +9,4 @@
 - 20:00 one left
 - 20:05 one inquired about food
 - 20:06 one came to study 
+- 20:07 one came to study
