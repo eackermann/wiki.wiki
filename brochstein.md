@@ -6,3 +6,4 @@
 - 19:29 two left (undergrads?)
 - 19:30 one left
 - 19:37 new grad student joined
+- 20:00 one left
