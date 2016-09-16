@@ -7,3 +7,5 @@
 - 19:30 one left
 - 19:37 new grad student joined
 - 20:00 one left
+- 20:05 one inquired about food
+- 20:06 one came to study 
