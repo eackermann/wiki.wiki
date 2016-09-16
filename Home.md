@@ -1,7 +1,7 @@
 #Etienne's PhD life wiki
 [[https://github.com/eackermann/wiki/wiki]]
 
-Office Location: BRC 702
+Office Location: BRC 702 [[office|https://www.office.com/1/?auth=2&home=1&from=PortalLanding&client-request-id=6fe5829b-411d-461b-af25-d24c9effd1a4]]
 
 ## Administrative Info
   * [[Starting in the lab|newbies]]
