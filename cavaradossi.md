@@ -1,9 +1,9 @@
 # Cavaradossi—continuous wireless multi environment recording
 
 **Extracting data**
-* 'dmesg' to check which interface the SD card is on
-* 'sudo dd if=/dev/sdb of=~/temp/sd4.img' to copy disk to HDD
-* './extract64 ~/temp/sd4.img ~/temp/sd4.dat' to extract image to .dat file (where 64 is used for 64GB card etc.)
+* `dmesg` to check which interface the SD card is on
+* `sudo dd if=/dev/sdb of=~/temp/sd4.img` to copy disk to HDD
+* `./extract64 ~/temp/sd4.img ~/temp/sd4.dat` to extract image to .dat file (where 64 is used for 64GB card etc.)
 
 **Description**
 18 (out-of-20) wireless SpikeGadgets headstage. 500 mAh batteries for approx 90 minute SD recordings.
