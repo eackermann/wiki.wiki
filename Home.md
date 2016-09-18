@@ -2,6 +2,7 @@
 [[https://github.com/eackermann/wiki/wiki]]
 
 Experimental forms!
+* [[schedule|https://docs.google.com/spreadsheets/d/14KegL5ALi0miQjIkOyj1LQAxaYtgDNtRuBJwnqvIr-s/edit#gid=0]]
 * [[state change|https://docs.google.com/a/rice.edu/forms/d/e/1FAIpQLSddJzxPHx3ihn55rvtcggudYjibZvJP1mXsObnY1J4bdMnRLA/viewform]]
 * [[swap SD card|https://docs.google.com/forms/d/e/1FAIpQLSfFAuET0YFWtV36tT5b5y-s6yltnYII-xNfu6KpSqHzzsCMCg/viewform]] 
 * [[extract SD card|https://docs.google.com/a/rice.edu/forms/d/e/1FAIpQLSemKBMy0-XfvPnkr1LIEjYFUZ4wWu44G9rAwutP8Crt2r-WkQ/viewform]]
